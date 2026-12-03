@@ -22,6 +22,10 @@ Bereits vorab können sich Sammlungsbesitzende Antworten auf folgende Fragen üb
 
 Als Planungshilfe für hochschulinterne Zwecke sowie die Abklärung, welches System für die längerfristige oder dauerhafte Aufbewahrung geeignet ist, wurde ein [Formular](https://forms.cloud.microsoft/pages/responsepage.aspx?id=yF8anR4yAUGuY1MHMHEawnIZv7VNuftMvSL8xX_pjR1UMTg0WjVOTUUxUDBHQTFVR1BUMVNaM1hRVC4u&route=shorturl) entwickelt.
 
+Zur vorbereitung der Datenübergabe steht folgende Checkliste zur Verfügung: 
+
+- [Checkliste zur Datenübergabe (PDF)](https://minio.campusderkuenste.ch/med-public/Datapublication/Checkliste_Daten%C3%BCbergabe.pdf)
+
 ### LoI & Leistungsvereinbarung
 
 Um eine geregelte Zusammenarbeit insb. im Rahmen von Drittmittelprojekten zu ermöglichen, kann die Mediathek einen LoI (Letter of Intent) ausstellen. Zudem bietet es sich an, die konkreten Voraussetzung für die Zusammenarbeit sowie die Nutzungsfrage der übergebenen Daten im Rahmen einer Leistungsvereinbarung zu regeln. Je nach Umfang müssen bestimmte Antrags- bzw. Unterzeichnungsläufe berücksichtigt werden. Für Externe gelten besondere Bedingungen.
